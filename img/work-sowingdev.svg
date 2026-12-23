@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 600 400" width="600" height="400">
+<defs><g id="p"><path fill="#3f7a40" d="M-6 2C-7 -60 -4 -110 -6 -172H6C4 -110 7 -60 6 2z"/><path fill="#4f8b4b" d="M0 -166C-28 -190 -28 -222 0 -252C28 -222 28 -190 0 -166zM0 -86C-45 -86 -78 -110 -80 -152C-38 -154 -2 -130 0 -86z"/><path fill="#6da863" d="M0 -122C2 -165 35 -190 80 -188C80 -148 48 -120 0 -122z"/></g></defs>
+<path fill="#e2eed6" d="M0 0h600v400H0z"/>
+<use xlink:href="#p" transform="translate(99.500 322) scale(.3)"/><use xlink:href="#p" transform="translate(221.500 322) scale(.53)"/><use xlink:href="#p" transform="translate(360 322) scale(.77)"/><use xlink:href="#p" transform="translate(499.500 322)"/>
+<path fill="#5b4636" d="M0 322h600v78H0z"/>
+</svg>

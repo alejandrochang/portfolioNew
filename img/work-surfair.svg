@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+<path fill="#cfe8f6" d="M0 0h600v400H0z"/>
+<circle cx="475" cy="93" r="38" fill="#ffd772"/>
+<path fill="#eef7fe" d="M0 311C75 286 185 288 256 316C305 309 360 309 410 316C455 291 530 284 600 298V400H0z"/>
+<path fill="#1b3e63" d="M81 158l36-5 60 51-50 20z"/>
+<path fill="#b5cdde" d="M116 233C124 241 190 243 250 238C380 229 486 206 496 176L300 190z"/>
+<path fill="#fff" d="M116 233C180 205 330 157 430 157C470 157 494 166 496 175C480 194 380 215 250 228C190 234 125 236 116 233z"/>
+<path fill="#1b3e63" d="M433 160C455 161 473 165 484 171L431 179zM264 217l86-14-56 93.500-37 7z"/>
+<g fill="#1b3e63"><rect x="221" y="197.500" width="20" height="15" rx="6" transform="rotate(-9 231 205)"/><rect x="258" y="191.500" width="20" height="15" rx="6" transform="rotate(-9 268 199)"/><rect x="295.500" y="185.500" width="20" height="15" rx="6" transform="rotate(-9 305.500 193)"/><rect x="334" y="179.500" width="20" height="15" rx="6" transform="rotate(-9 344 187)"/><rect x="371" y="173.500" width="20" height="15" rx="6" transform="rotate(-9 381 181)"/></g>
+</svg>
