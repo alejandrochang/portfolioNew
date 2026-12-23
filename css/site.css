@@ -83,6 +83,7 @@ h2 { font-size: 34px; line-height: 1.2; letter-spacing: -0.025em; }
 .card .meta { margin-top: 14px; }
 .card h3 { margin-top: 3px; font-size: 20px; line-height: 1.4; letter-spacing: -0.015em; }
 .card p:last-child { margin-top: 5px; color: var(--ink-2); }
+.card-wide { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; gap: 0 30px; align-items: center; }
 
 /* Case studies */
 .wash { padding-block: 72px; background: var(--wash); }
@@ -155,7 +156,7 @@ h2 { font-size: 34px; line-height: 1.2; letter-spacing: -0.025em; }
 	.study-head { padding-top: 32px; }
 	.section, .wash { padding-block: 56px; }
 	h2 { font-size: 28px; }
-	.work-grid, .feature, .notes li, .about, .study { grid-template-columns: 1fr; }
+	.work-grid, .feature, .card-wide, .notes li, .about, .study { grid-template-columns: 1fr; }
 	.feature { padding: 28px 24px; gap: 32px; }
 	.feature h3, .study-body .result { font-size: 26px; }
 	.work-grid { gap: 40px; }
