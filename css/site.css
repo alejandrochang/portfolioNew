@@ -104,6 +104,8 @@ h2 { font-size: 34px; line-height: 1.2; letter-spacing: -0.025em; }
 .bars i { display: block; border-radius: 6px; background: var(--red); height: 207px; }
 .bars .before i { background: var(--peach); height: 72px; }
 .bars .meta { margin-top: 8px; }
+.bars-coverage i { background: #5b36c9; }
+.bars-coverage .before i { height: 123px; background: #a78bf0; }
 
 .notes { margin-top: 30px; border-top: 1px solid var(--rule); }
 .notes li { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 36px; padding-block: 18px; border-bottom: 1px solid var(--rule); }
@@ -138,6 +140,13 @@ h2 { font-size: 34px; line-height: 1.2; letter-spacing: -0.025em; }
 .study-body h2 { font-size: 26px; }
 .study-body p { margin-top: 14px; }
 .study-body .result { padding: 24px 28px; background: var(--blush); border-radius: var(--radius); font-size: 32px; font-weight: 500; line-height: 1.22; letter-spacing: -0.025em; text-wrap: balance; }
+.study-body h3 { margin-top: 24px; font-size: 20px; line-height: 1.4; letter-spacing: -0.015em; }
+.study-body h3 + p { margin-top: 5px; }
+.figures { width: 100%; margin-top: 24px; border-collapse: collapse; font-variant-numeric: tabular-nums; line-height: 1.4; }
+.figures th, .figures td { padding: 13px 0 13px 16px; border-bottom: 1px solid var(--rule); font-weight: 400; text-align: right; }
+.figures th:first-child { padding-left: 0; text-align: left; }
+.figures thead th { color: var(--muted); font-size: 14px; }
+.figures td:last-child { font-weight: 500; }
 
 /* Footer */
 .site-footer .wrap {
