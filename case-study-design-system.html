@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8">
+	<title>A design system AI agents can build with | Alejandro Chang</title>
+	<meta name="description" content="How Alejandro Chang audited 2,661 UI files at Hamilton AI, removed a legacy UI kit, and gave people and AI coding agents one standard to build with.">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta property="og:title" content="A design system AI agents can build with | Alejandro Chang">
+	<meta property="og:description" content="How Alejandro Chang audited 2,661 UI files at Hamilton AI, removed a legacy UI kit, and gave people and AI coding agents one standard to build with.">
+	<meta property="og:type" content="website">
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="A design system AI agents can build with | Alejandro Chang">
+	<meta name="twitter:description" content="How Alejandro Chang audited 2,661 UI files at Hamilton AI, removed a legacy UI kit, and gave people and AI coding agents one standard to build with.">
+	<link rel="preload" href="fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+	<link rel="stylesheet" href="css/site.css?v=3">
+</head>
+
+<body>
+	<a class="skip" href="#main">Skip to content</a>
+	<header class="site-header">
+		<div class="wrap">
+			<a class="name" href="index.html">Alejandro Chang</a>
+			<nav aria-label="Main">
+				<ul>
+					<li><a href="index.html#work">Work</a></li>
+					<li><a href="index.html#case-studies">Case studies</a></li>
+					<li><a href="index.html#about">About</a></li>
+					<li><a href="files/Alejandro_Chang_Resume.pdf" download>Resume</a></li>
+				</ul>
+			</nav>
+		</div>
+	</header>
+
+	<main id="main" class="wrap">
+		<div class="study-head">
+			<p class="meta">Case study, Hamilton AI</p>
+			<h1>A design system AI agents can build with</h1>
+			<p class="lead">In the world of rapid prototyping, agents can crank out a UI quicker than you can review it, but without the right guardrails chaos ensues.
+				An issue we kept running into was non-deterministic UI output as we built different parts of the app. Agents were building UI in a thousand different ways, without a source of truth. Competing truths only create inconsistencies in the product.
+		</div>
+		<img class="study-art" style="object-position: 50% 30%" src="img/work-hamilton.svg" width="600" height="400" alt="Illustration of three color tokens feeding the parts of an app screen, with an AI sparkle">
+		<div class="study">
+			<dl class="pairs">
+				<div>
+					<dt>Role</dt>
+					<dd>Led the audit, migration and standard</dd>
+				</div>
+				<div>
+					<dt>Platform</dt>
+					<dd>Web</dd>
+				</div>
+				<div>
+					<dt>Result</dt>
+					<dd>Legacy UI kit removed, 76% design-system coverage so far</dd>
+				</div>
+				<div>
+					<dt>Timeline</dt>
+					<dd>September 2026 to now</dd>
+				</div>
+				<div>
+					<dt>Tools</dt>
+					<dd>Mantine, Tailwind, Storybook, Claude Code, Codex, Cursor</dd>
+				</div>
+			</dl>
+			<div class="study-body">
+				<section>
+					<h2>The problem</h2>
+					<p>The main question was: why is this happening?</p>
+					<p>Hamilton’s web app ran on two UI kits, not by design but by rapid prototyping. Something that was once a quick bandaid for product, became a system failure. 
+					I led the work to give people and agents one system to build with.</p>
+					<p>I started with an audit of 2,661 UI files. 56% used only Mantine, 24% used only shadcn, and 18% used Tailwind with no kit at all. There were four table implementations and eight definitions of a status badge.</p>
+					<p>Most of the mixing was between screens, so as you went through the product the UI changed identity as you moved through it. Mantine was already the written standard, but there were no shared tokens, no component catalog and no enforcement. An agent asked to build a table had four examples to copy and no way to know which was right.</p>
+				</section>
+				<section>
+					<h2>Actions speak louder than words</h2>
+					<p>AI coding agents kept inventing UI because the standard wasn’t something they
+					could see or had to follow. Even when correcting the agent mid-development to have clearer product output, it was like telling a child not to eat candy while handing them the bag. The agent was only as strong as what it could see, and what it was seeing was repeated components across the codebase with no boundaries, no standards and no guardrails. </p>
+					<p>Although it seemed like the product was moving at record speed, fixes were coming along with it. Speed was going up, but it felt like quality was going down and ultimately slowing us down.</p>
+					<p>Efficiency = Speed x Quality</p>
+				</section>
+				<section>
+					<h2>My role</h2>
+					<p>I led this project end to end, running the audit, removing the legacy kit, and defining the standard that replaced it: Mantine components and design tokens. With that standard in place, colors began to look similar, primitives became more consistent, and the product began to look like a single entity. I pursued these fixes on a principled approach, every change was a step towards a more consistent product.</p>
+				</section>
+				<section>
+					<h2>The approach</h2>
+					<h3>Remove the second option</h3>
+					<p>As long as two kits were in the codebase, both looked correct. We took shadcn out completely: 638 files, 1,379 references and 25 dependencies, across 14 pull requests in about two weeks.</p>
+					<h3>Write the standard where agents read it</h3>
+					<p>Alongside the removal, I documented the components in Storybook starting from 0 to 87 story files. Claude Code, Codex and Cursor all work from the same rules and design system, so the standard doesn’t depend on which tool someone prefers. The result was an agnostic design system for agents to build with.</p>
+					<h3>Make drift hard to merge</h3>
+					<p>Rules only help when guardrails are in place. CI checks now warn and block changes that move away from the system. Metrics such as design-system coverage, UI files using the design system and how often pages use shared components help the author of changes see how they're influencing the product and whether they should make any fixes if they’re veering off the design system.</p>
+				</section>
+				<section>
+					<h2>The result</h2>
+					<p class="result">One UI kit instead of two, and 93% fewer files with raw colors.</p>
+					<table class="figures">
+						<thead>
+							<tr><th scope="col">Measure</th><th scope="col">Before</th><th scope="col">Now</th></tr>
+						</thead>
+						<tbody>
+							<tr><th scope="row">Files using the legacy kit</th><td>638</td><td>0</td></tr>
+							<tr><th scope="row">Files with raw Tailwind colors</th><td>1,248</td><td>85</td></tr>
+							<tr><th scope="row">Storybook story files</th><td>0</td><td>87</td></tr>
+							<tr><th scope="row">Design-system coverage</th><td>45%</td><td>76%</td></tr>
+						</tbody>
+					</table>
+				</section>
+				<section>
+					<h2>What I learned</h2>
+					<p>Three principles on design systems for agents came out of this work: make it visible, make it singular, make it stick.</p>
+					<h3>Make it visible</h3>
+					<p>Agents copy what they see, not what you tell them. Even with standards in place, when code contradicts it, consistency suffers. The codebase is the real prompt, so if consistency is to be enforced, it needs to be visible not only to the author but to the agent.</p>
+					<h3>Make it singular</h3>
+					<p>Theres power in simplicity. There has never been a more important time to simplify then now. Agents have high confidence and poor judgement. A source of truth will always steer judgement for agents, which is a must in todays development world.</p>
+					<h3>Make it stick</h3>
+					<p>A standard only holds if it’s enforced. Boundaries are a superpower for agents. It allows for engineers to establish what taste looks like, what standards are and what a human considers to be an excellent product.</p>
+				</section>
+				<p><a class="link link-strong" href="index.html#case-studies">Back to all case studies</a></p>
+			</div>
+		</div>
+	</main>
+
+	<footer class="site-footer" id="contact">
+		<div class="wrap">
+			<p class="place">San Francisco Bay Area, CA <time data-clock></time></p>
+			<ul>
+				<li><a href="mailto:alejandrochang10@gmail.com">alejandrochang10@gmail.com</a></li>
+				<li><a href="tel:+16507168403">+1 (650) 716-8403</a></li>
+				<li><a href="https://www.linkedin.com/in/alejandro-chang/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+				<li><a href="https://github.com/alejandrochang" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+			</ul>
+		</div>
+	</footer>
+
+	<script src="js/site.js"></script>
+</body>
+
+</html>
